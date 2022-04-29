@@ -1,0 +1,4 @@
+C:\WINDOWS\system32\wsl.exe --distribution Ubuntu-20.04 --exec /bin/bash -c "export CLION_IDE=TRUE && export JETBRAINS_IDE=TRUE && cd '/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug-wsl' && /usr/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G 'CodeBlocks - Unix Makefiles' -S '/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/2022-spring-ce-oop-week9-semester-project-team-c' -B '/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug-wsl'"
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug-wsl
