@@ -4,7 +4,7 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_CXX
-  "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/2022-spring-ce-oop-week9-semester-project-team-c/main.cpp" "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug-wsl/CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/main.cpp.o"
+  "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/main.cpp" "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug-wsl/CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/main.cpp.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")
 

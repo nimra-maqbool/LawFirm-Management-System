@@ -44,10 +44,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/2022-spring-ce-oop-week9-semester-project-team-c"
+CMAKE_SOURCE_DIR = "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug-wsl"
+CMAKE_BINARY_DIR = "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug-wsl"
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -74,14 +74,14 @@ clean: CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/clean
 CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/all:
 	$(MAKE) -f CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/build.make CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/depend
 	$(MAKE) -f CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/build.make CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir="/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug-wsl/CMakeFiles" --progress-num=1,2 "Built target 2022_spring_ce_oop_week9_semester_project_team_c"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir="/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug-wsl/CMakeFiles" --progress-num=1,2 "Built target 2022_spring_ce_oop_week9_semester_project_team_c"
 .PHONY : CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug-wsl/CMakeFiles" 2
+	$(CMAKE_COMMAND) -E cmake_progress_start "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug-wsl/CMakeFiles" 2
 	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug-wsl/CMakeFiles" 0
+	$(CMAKE_COMMAND) -E cmake_progress_start "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug-wsl/CMakeFiles" 0
 .PHONY : CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/rule
 
 # Convenience name for target.
