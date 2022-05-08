@@ -14,12 +14,6 @@
 # EXTERNAL cache entries
 ########################
 
-//Value Computed by CMake
-2022_spring_ce_oop_week9_semester_project_team_c_BINARY_DIR:STATIC=/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug-wsl
-
-//Value Computed by CMake
-2022_spring_ce_oop_week9_semester_project_team_c_SOURCE_DIR:STATIC=/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system
-
 //Path to a program.
 CMAKE_ADDR2LINE:FILEPATH=/usr/bin/addr2line
 
@@ -162,7 +156,7 @@ CMAKE_PROJECT_DESCRIPTION:STATIC=
 CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
 
 //Value Computed by CMake
-CMAKE_PROJECT_NAME:STATIC=2022_spring_ce_oop_week9_semester_project_team_c
+CMAKE_PROJECT_NAME:STATIC=law-firm-management-system
 
 //Path to a program.
 CMAKE_RANLIB:FILEPATH=/usr/bin/ranlib
@@ -231,6 +225,12 @@ ProcessorCount_cmd_nproc:FILEPATH=/usr/bin/nproc
 
 //Path to a program.
 ProcessorCount_cmd_sysctl:FILEPATH=/usr/sbin/sysctl
+
+//Value Computed by CMake
+law-firm-management-system_BINARY_DIR:STATIC=/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug-wsl
+
+//Value Computed by CMake
+law-firm-management-system_SOURCE_DIR:STATIC=/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system
 
 
 ########################

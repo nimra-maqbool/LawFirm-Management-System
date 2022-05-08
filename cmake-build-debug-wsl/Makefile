@@ -111,17 +111,71 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named 2022_spring_ce_oop_week9_semester_project_team_c
+# Target rules for targets named law-firm-management-system
 
 # Build rule for target.
-2022_spring_ce_oop_week9_semester_project_team_c: cmake_check_build_system
-	$(MAKE) -f CMakeFiles/Makefile2 2022_spring_ce_oop_week9_semester_project_team_c
-.PHONY : 2022_spring_ce_oop_week9_semester_project_team_c
+law-firm-management-system: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 law-firm-management-system
+.PHONY : law-firm-management-system
 
 # fast build rule for target.
-2022_spring_ce_oop_week9_semester_project_team_c/fast:
-	$(MAKE) -f CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/build.make CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/build
-.PHONY : 2022_spring_ce_oop_week9_semester_project_team_c/fast
+law-firm-management-system/fast:
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/build
+.PHONY : law-firm-management-system/fast
+
+database/DatabaseHandler.o: database/DatabaseHandler.cpp.o
+
+.PHONY : database/DatabaseHandler.o
+
+# target to build an object file
+database/DatabaseHandler.cpp.o:
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/database/DatabaseHandler.cpp.o
+.PHONY : database/DatabaseHandler.cpp.o
+
+database/DatabaseHandler.i: database/DatabaseHandler.cpp.i
+
+.PHONY : database/DatabaseHandler.i
+
+# target to preprocess a source file
+database/DatabaseHandler.cpp.i:
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/database/DatabaseHandler.cpp.i
+.PHONY : database/DatabaseHandler.cpp.i
+
+database/DatabaseHandler.s: database/DatabaseHandler.cpp.s
+
+.PHONY : database/DatabaseHandler.s
+
+# target to generate assembly for a file
+database/DatabaseHandler.cpp.s:
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/database/DatabaseHandler.cpp.s
+.PHONY : database/DatabaseHandler.cpp.s
+
+login-system/loginManager.o: login-system/loginManager.cpp.o
+
+.PHONY : login-system/loginManager.o
+
+# target to build an object file
+login-system/loginManager.cpp.o:
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/login-system/loginManager.cpp.o
+.PHONY : login-system/loginManager.cpp.o
+
+login-system/loginManager.i: login-system/loginManager.cpp.i
+
+.PHONY : login-system/loginManager.i
+
+# target to preprocess a source file
+login-system/loginManager.cpp.i:
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/login-system/loginManager.cpp.i
+.PHONY : login-system/loginManager.cpp.i
+
+login-system/loginManager.s: login-system/loginManager.cpp.s
+
+.PHONY : login-system/loginManager.s
+
+# target to generate assembly for a file
+login-system/loginManager.cpp.s:
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/login-system/loginManager.cpp.s
+.PHONY : login-system/loginManager.cpp.s
 
 main.o: main.cpp.o
 
@@ -129,7 +183,7 @@ main.o: main.cpp.o
 
 # target to build an object file
 main.cpp.o:
-	$(MAKE) -f CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/build.make CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/main.cpp.o
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/main.cpp.o
 .PHONY : main.cpp.o
 
 main.i: main.cpp.i
@@ -138,7 +192,7 @@ main.i: main.cpp.i
 
 # target to preprocess a source file
 main.cpp.i:
-	$(MAKE) -f CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/build.make CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/main.cpp.i
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/main.cpp.i
 .PHONY : main.cpp.i
 
 main.s: main.cpp.s
@@ -147,7 +201,7 @@ main.s: main.cpp.s
 
 # target to generate assembly for a file
 main.cpp.s:
-	$(MAKE) -f CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/build.make CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/main.cpp.s
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/main.cpp.s
 .PHONY : main.cpp.s
 
 # Help Target
@@ -158,7 +212,13 @@ help:
 	@echo "... depend"
 	@echo "... rebuild_cache"
 	@echo "... edit_cache"
-	@echo "... 2022_spring_ce_oop_week9_semester_project_team_c"
+	@echo "... law-firm-management-system"
+	@echo "... database/DatabaseHandler.o"
+	@echo "... database/DatabaseHandler.i"
+	@echo "... database/DatabaseHandler.s"
+	@echo "... login-system/loginManager.o"
+	@echo "... login-system/loginManager.i"
+	@echo "... login-system/loginManager.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

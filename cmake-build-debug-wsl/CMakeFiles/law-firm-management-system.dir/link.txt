@@ -1,0 +1,1 @@
+/usr/bin/c++  -g   CMakeFiles/law-firm-management-system.dir/main.cpp.o CMakeFiles/law-firm-management-system.dir/database/DatabaseHandler.cpp.o CMakeFiles/law-firm-management-system.dir/login-system/loginManager.cpp.o  -o law-firm-management-system 

@@ -1,1 +1,0 @@
-/usr/bin/c++  -g   CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/main.cpp.o  -o 2022_spring_ce_oop_week9_semester_project_team_c 

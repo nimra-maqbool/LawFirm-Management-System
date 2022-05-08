@@ -1,0 +1,12 @@
+@startuml
+'https://plantuml.com/class-diagram
+
+skinparam classAttributeIconSize 0
+
+frame databaseHandler{
+class database{
+
+}
+}
+
+@enduml

@@ -53,7 +53,7 @@ CMAKE_BINARY_DIR = "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/P
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/all
+all: CMakeFiles/law-firm-management-system.dir/all
 
 .PHONY : all
 
@@ -63,36 +63,36 @@ preinstall:
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/clean
+clean: CMakeFiles/law-firm-management-system.dir/clean
 
 .PHONY : clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir
+# Target rules for target CMakeFiles/law-firm-management-system.dir
 
 # All Build rule for target.
-CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/all:
-	$(MAKE) -f CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/build.make CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/depend
-	$(MAKE) -f CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/build.make CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir="/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug-wsl/CMakeFiles" --progress-num=1,2 "Built target 2022_spring_ce_oop_week9_semester_project_team_c"
-.PHONY : CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/all
+CMakeFiles/law-firm-management-system.dir/all:
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/depend
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir="/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug-wsl/CMakeFiles" --progress-num=1,2,3,4 "Built target law-firm-management-system"
+.PHONY : CMakeFiles/law-firm-management-system.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug-wsl/CMakeFiles" 2
-	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/all
+CMakeFiles/law-firm-management-system.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug-wsl/CMakeFiles" 4
+	$(MAKE) -f CMakeFiles/Makefile2 CMakeFiles/law-firm-management-system.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start "/mnt/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug-wsl/CMakeFiles" 0
-.PHONY : CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/rule
+.PHONY : CMakeFiles/law-firm-management-system.dir/rule
 
 # Convenience name for target.
-2022_spring_ce_oop_week9_semester_project_team_c: CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/rule
+law-firm-management-system: CMakeFiles/law-firm-management-system.dir/rule
 
-.PHONY : 2022_spring_ce_oop_week9_semester_project_team_c
+.PHONY : law-firm-management-system
 
 # clean rule for target.
-CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/clean:
-	$(MAKE) -f CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/build.make CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/clean
-.PHONY : CMakeFiles/2022_spring_ce_oop_week9_semester_project_team_c.dir/clean
+CMakeFiles/law-firm-management-system.dir/clean:
+	$(MAKE) -f CMakeFiles/law-firm-management-system.dir/build.make CMakeFiles/law-firm-management-system.dir/clean
+.PHONY : CMakeFiles/law-firm-management-system.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.
