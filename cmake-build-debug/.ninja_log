@@ -4,3 +4,8 @@
 543	7218	1652619313974108000	CMakeFiles/law_firm_case_management_system.dir/database/DatabaseHandler.cpp.o	983c0cb05cb46bfe
 131	7404	1652619314163107100	CMakeFiles/law_firm_case_management_system.dir/config/config.cpp.o	fb7baeb7febae7c4
 7405	8802	1652619315501113100	law_firm_case_management_system.exe	5547f15893ce8374
+47	2972	1652619577853243300	CMakeFiles/law_firm_case_management_system.dir/main.cpp.o	3d4beeee6b19223c
+103	2976	1652619577848241600	CMakeFiles/law_firm_case_management_system.dir/database/databaseAttributes.cpp.o	895547ce4d06761c
+175	3065	1652619577950241800	CMakeFiles/law_firm_case_management_system.dir/config/config.cpp.o	fb7baeb7febae7c4
+231	3231	1652619578126118400	CMakeFiles/law_firm_case_management_system.dir/database/DatabaseHandler.cpp.o	983c0cb05cb46bfe
+3232	3762	1652619578657115000	law_firm_case_management_system.exe	5547f15893ce8374
