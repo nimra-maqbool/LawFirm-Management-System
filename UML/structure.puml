@@ -1,0 +1,35 @@
+@startuml
+'https://plantuml.com/class-diagram
+skinparam classAttributeIconSize 0
+DbCredentials --|> ConfigCheck
+DbCredentials --o DatabaseHandler
+
+class DbCredentials{
++ hostname : string
++ username : string
++ password : string
++ database :  string
++ port : int
++ DbCredentials()
+
+}
+class ConfigCheck{
+-connection: MYSQL*
+-checkConfigFileLocation : const string
+-credentials : DbCredentials
+
+
+}
+
+
+class DatabaseHandler{
+-*credentials : DbCredentials
+-connection : MYSQL*
+-DatabaseHandler(DbCredentials *cr)
+-*instance : DatabaseHandler
++ initialize(DbCredentials credentials): DatabaseHandler
+
+}
+
+
+@enduml
