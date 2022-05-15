@@ -1,3 +1,0 @@
-/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/build-cygwin-debug/CMakeFiles/law_firm_case_management_system.dir
-/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/build-cygwin-debug/CMakeFiles/edit_cache.dir
-/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/build-cygwin-debug/CMakeFiles/rebuild_cache.dir
