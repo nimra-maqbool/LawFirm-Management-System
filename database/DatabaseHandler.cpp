@@ -4,6 +4,7 @@
 
 #include "DatabaseHandler.h"
 #include "mysql/mysql.h"
+#include "../include-headers/include-std.h"
 
 bool checkCredentials(DbCredentials &cr) { // to check if the credentials are right
     MYSQL *connection = mysql_init(nullptr);
@@ -26,21 +27,34 @@ bool checkCredentials(DbCredentials &cr) { // to check if the credentials are ri
         return true;
     }
 }
+
 // singleton type class constructor
-DatabaseHandler::DatabaseHandler(DbCredentials *cr) {
+DatabaseHandler::DatabaseHandler(DbCredentials &cr) {
     credentials = cr;
     connection = mysql_init(nullptr);
-    mysql_real_connect(connection, credentials->hostname.c_str(), credentials->username.c_str(),
-                       credentials->password.c_str(),
-                       credentials->database.c_str(), credentials->port, nullptr, 0);
 
-
+    if (!mysql_real_connect(connection, credentials.hostname.c_str(), credentials.username.c_str(),
+                            credentials.password.c_str(),
+                            credentials.database.c_str(), credentials.port, nullptr, 0)) {
+        cout << "Connection Error\n" << mysql_error(connection) << endl;
+    } else {
+        cout << "Connection Established successfully\n";
     }
-// singleton type class initializer
-DatabaseHandler* DatabaseHandler::initialize(DatabaseHandler &cr) {
-    if (!instance){
-        instance = new DatabaseHandler(reinterpret_cast<DbCredentials *>(&cr));
+
+}
+
+DatabaseHandler *DatabaseHandler::createInstance(DbCredentials &cr) {
+    DbCredentials c = cr;
+    if (!instance) {
+        instance = new DatabaseHandler (c);
     }
 
     return instance;
 }
+
+
+
+
+
+
+

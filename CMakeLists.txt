@@ -5,10 +5,11 @@ set(CMAKE_CXX_STANDARD 14)
 
 add_executable(law_firm_case_management_system
         main.cpp
-        database/databaseAttributes.cpp
-        database/databaseAttributes.h
         config/config.cpp
         config/config.h
-        include-headers/include-std.h database/DatabaseHandler.cpp database/DatabaseHandler.h database/DbCredentials.h)
+        include-headers/include-std.h
+        database/DatabaseHandler.cpp
+        database/DatabaseHandler.h
+        database/DbCredentials.h)
 
 target_link_libraries(law_firm_case_management_system mysqlclient)

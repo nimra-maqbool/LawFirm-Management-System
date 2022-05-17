@@ -5,20 +5,17 @@
 #ifndef LAW_FIRM_CASE_MANAGEMENT_SYSTEM_DATABASEHANDLER_H
 #define LAW_FIRM_CASE_MANAGEMENT_SYSTEM_DATABASEHANDLER_H
 
-#include "databaseAttributes.h"
+#include "mysql/mysql.h"
 #include "DbCredentials.h"
 
 class DatabaseHandler {
-    DbCredentials *credentials;
+    DbCredentials credentials;
     MYSQL *connection;
-    DatabaseHandler *instance;
-    DatabaseHandler(DbCredentials *cr);
-
+    static DatabaseHandler *instance;
+    explicit DatabaseHandler(DbCredentials &cr);
 
 public:
-
-    DatabaseHandler * initialize(DatabaseHandler &cr);
-
+    static DatabaseHandler *createInstance(DbCredentials &cr);
 };
 
 

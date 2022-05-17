@@ -22,6 +22,14 @@ public:
         database = " ";
         port = 0;
     }
+
+    void display() const{
+        cout << "hostname: " << hostname << endl;
+        cout << "username: " << username << endl;
+        cout << "password: " << password << endl;
+        cout << "database: " << database << endl;
+        cout << "port: " << port << endl;
+    }
 };
 
 
