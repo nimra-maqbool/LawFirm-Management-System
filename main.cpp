@@ -17,11 +17,14 @@ int main() {
         cout << "First time configuration required\n";
         config.setupForFirstTime();
     }
-    DbCredentials credentials = config.loadDatabaseCredentials();
-    DatabaseHandler *database = database->createInstance(credentials);
+    DbCredentials credentials;
+    config.loadDatabaseCredentials(credentials);
+    DatabaseHandler *database = database->createInstance();
+    database->setCredentials(credentials);
+    database->makeConnection();
 
 
 
-
+    database->closeConnection();
     return 0;
 }

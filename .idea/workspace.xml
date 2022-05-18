@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="CMakeRunConfigurationManager">
     <generated>
       <config projectName="law_firm_case_management_system" targetName="law_firm_case_management_system" />
@@ -12,30 +15,19 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3b39633c-f529-45c2-ae89-fc6af0adfbb4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/f-config.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-debug/.cmake/api/v1/reply/cmakeFiles-v1-eb7bc23326b5791f65a0.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-debug/.cmake/api/v1/reply/codemodel-v2-91fc53cfe084608b45b0.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-debug/.cmake/api/v1/reply/index-2022-05-15T12-59-09-0414.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-debug/.cmake/api/v1/reply/target-law_firm_case_management_system-Debug-49bf53a252a5b46d8a88.json" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-debug/.ninja_deps" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/.ninja_deps" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-debug/.ninja_log" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/.ninja_log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-debug/CMakeFiles/clion-log.txt" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/CMakeFiles/clion-log.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-debug/CMakeFiles/law_firm_case_management_system.dir/config/config.cpp.o" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/CMakeFiles/law_firm_case_management_system.dir/config/config.cpp.o" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-debug/CMakeFiles/law_firm_case_management_system.dir/database/DatabaseHandler.cpp.o" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/CMakeFiles/law_firm_case_management_system.dir/database/DatabaseHandler.cpp.o" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-debug/CMakeFiles/law_firm_case_management_system.dir/main.cpp.o" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/CMakeFiles/law_firm_case_management_system.dir/main.cpp.o" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cmake-build-debug/Testing/Temporary/LastTest.log" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/Testing/Temporary/LastTest.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-debug/build.ninja" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/build.ninja" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cmake-build-debug/law_firm_case_management_system.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cmake-build-debug/law_firm_case_management_system.exe" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/law_firm_case_management_system.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/config/config.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/config/config.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/config.h" beforeDir="false" afterPath="$PROJECT_DIR$/config/config.h" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/database/DatabaseHandler.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/database/DatabaseHandler.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/database/DatabaseHandler.h" beforeDir="false" afterPath="$PROJECT_DIR$/database/DatabaseHandler.h" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/database/DbCredentials.h" beforeDir="false" afterPath="$PROJECT_DIR$/database/DbCredentials.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/database/credentials.txt" beforeDir="false" afterPath="$PROJECT_DIR$/database/credentials.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/database/databaseAttributes.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/database/databaseAttributes.h" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/include-headers/include-std.h" beforeDir="false" afterPath="$PROJECT_DIR$/include-headers/include-std.h" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/main.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -75,15 +67,11 @@
     "WebServerToolWindowFactoryState": "false",
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
-    "cmake.loaded.for.project": "true"
+    "cmake.loaded.for.project": "true",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
 }]]></component>
   <component name="RunManager">
-    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" PASS_PARENT_ENVS_2="true">
-      <method v="2">
-        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="law_firm_case_management_system" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="law_firm_case_management_system" TARGET_NAME="law_firm_case_management_system" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="law_firm_case_management_system" RUN_TARGET_NAME="law_firm_case_management_system">
       <method v="2">
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
@@ -100,7 +88,9 @@
       <updated>1652619239737</updated>
       <workItem from="1652619242301" duration="1000" />
       <workItem from="1652619530177" duration="146000" />
-      <workItem from="1652698419084" duration="8024000" />
+      <workItem from="1652698419084" duration="8239000" />
+      <workItem from="1652789269423" duration="2000" />
+      <workItem from="1652790317613" duration="6112000" />
     </task>
     <servers />
   </component>

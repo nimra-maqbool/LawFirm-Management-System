@@ -81,39 +81,43 @@ void Config::setupForFirstTime() {
     checkConfigFile << " ";
     checkConfigFile.close();
 
-    //mysql_close(connection);
+    mysql_close(connection);
 
 }
 
-DbCredentials Config::loadDatabaseCredentials() {
-    DbCredentials credentials;
+void Config::loadDatabaseCredentials(DbCredentials &credentials) {
     databaseCredentialsFile.open(databaseCredentialsFileLocation, ios::in);
     string inLine;
     int line = 0;
     if (databaseCredentialsFile.is_open()){
-        while (!databaseCredentialsFile.eof()){
-            if (line != 5){
-                getline(databaseCredentialsFile,inLine);
-            }
-            line++;
-            if (line == 1){
-                credentials.hostname = inLine;
-            } else if (line == 2){
-                credentials.username = inLine;
-            } else if (line == 3){
-                credentials.password = inLine;
-            } else if (line == 4){
-                credentials.database = inLine;
-            } else if (line == 5){
-                databaseCredentialsFile >> credentials.port;
-            }
+        databaseCredentialsFile >> credentials.hostname;
+        databaseCredentialsFile >> credentials.username;
+        databaseCredentialsFile >> credentials.password;
+        databaseCredentialsFile >> credentials.database;
+        databaseCredentialsFile >> credentials.port;
+//        while (!databaseCredentialsFile.eof()){
+//            if (line != 5){
+//                getline(databaseCredentialsFile,inLine);
+//            }
+//            line++;
+//            if (line == 1){
+//                credentials.hostname = inLine;
+//            } else if (line == 2){
+//                credentials.username = inLine;
+//            } else if (line == 3){
+//                credentials.password = inLine;
+//            } else if (line == 4){
+//                credentials.database = inLine;
+//            } else if (line == 5){
+//                databaseCredentialsFile >> credentials.port;
+//            }
 
-        }
+   //     }
     } else {
         cout << "error. file does not exist\n";
     }
 
-    return {};
+
 }
 
 

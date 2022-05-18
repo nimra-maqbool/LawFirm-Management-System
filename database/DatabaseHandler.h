@@ -9,17 +9,20 @@
 #include "DbCredentials.h"
 
 class DatabaseHandler {
-    DbCredentials credentials;
     MYSQL *connection;
     static DatabaseHandler *instance;
-    explicit DatabaseHandler(DbCredentials &cr);
-
+    DatabaseHandler();
+    friend MYSQL ;
 public:
-    static DatabaseHandler *createInstance(DbCredentials &cr);
+    DbCredentials credentials;
+    static DatabaseHandler *createInstance();
+    void makeConnection();
+    void setCredentials(DbCredentials &cr);
+    void closeConnection();
+
 };
 
 
 bool checkCredentials(DbCredentials &cr);
-
 
 #endif //LAW_FIRM_CASE_MANAGEMENT_SYSTEM_DATABASEHANDLER_H

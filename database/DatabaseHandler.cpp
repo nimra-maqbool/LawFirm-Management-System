@@ -29,13 +29,24 @@ bool checkCredentials(DbCredentials &cr) { // to check if the credentials are ri
 }
 
 // singleton type class constructor
-DatabaseHandler::DatabaseHandler(DbCredentials &cr) {
-    credentials = cr;
+DatabaseHandler::DatabaseHandler() {
     connection = mysql_init(nullptr);
+}
 
+DatabaseHandler *DatabaseHandler::createInstance() {
+    if (!instance) {
+        instance = new DatabaseHandler;
+    }
+    return instance;
+}
+
+void DatabaseHandler::makeConnection() {
     if (!mysql_real_connect(connection, credentials.hostname.c_str(), credentials.username.c_str(),
                             credentials.password.c_str(),
-                            credentials.database.c_str(), credentials.port, nullptr, 0)) {
+                            credentials.database.c_str(),
+                            credentials.port,
+                            nullptr,
+                            0)) {
         cout << "Connection Error\n" << mysql_error(connection) << endl;
     } else {
         cout << "Connection Established successfully\n";
@@ -43,13 +54,20 @@ DatabaseHandler::DatabaseHandler(DbCredentials &cr) {
 
 }
 
-DatabaseHandler *DatabaseHandler::createInstance(DbCredentials &cr) {
-    DbCredentials c = cr;
-    if (!instance) {
-        instance = new DatabaseHandler (c);
-    }
+void DatabaseHandler::setCredentials(DbCredentials &cr) {
+    credentials.hostname = cr.hostname;
 
-    return instance;
+    credentials.username = cr.username;
+
+    credentials.password = cr.password;
+
+    credentials.database = cr.database;
+
+    credentials.port = cr.port;
+}
+
+void DatabaseHandler::closeConnection() {
+    mysql_close(connection);
 }
 
 
