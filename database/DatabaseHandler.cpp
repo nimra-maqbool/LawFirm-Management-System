@@ -4,6 +4,7 @@
 
 #include "DatabaseHandler.h"
 #include "mysql/mysql.h"
+#include "../include-headers/include-std.h"
 
 bool checkCredentials(DbCredentials &cr) { // to check if the credentials are right
     MYSQL *connection = mysql_init(nullptr);
@@ -26,21 +27,52 @@ bool checkCredentials(DbCredentials &cr) { // to check if the credentials are ri
         return true;
     }
 }
+
 // singleton type class constructor
-DatabaseHandler::DatabaseHandler(DbCredentials *cr) {
-    credentials = cr;
+DatabaseHandler::DatabaseHandler() {
     connection = mysql_init(nullptr);
-    mysql_real_connect(connection, credentials->hostname.c_str(), credentials->username.c_str(),
-                       credentials->password.c_str(),
-                       credentials->database.c_str(), credentials->port, nullptr, 0);
+}
 
-
+DatabaseHandler *DatabaseHandler::createInstance() {
+    if (!instance) {
+        instance = new DatabaseHandler;
     }
-// singleton type class initializer
-DatabaseHandler* DatabaseHandler::initialize(DatabaseHandler &cr) {
-    if (!instance){
-        instance = new DatabaseHandler(reinterpret_cast<DbCredentials *>(&cr));
-    }
-
     return instance;
 }
+
+void DatabaseHandler::makeConnection() {
+    if (!mysql_real_connect(connection, credentials.hostname.c_str(), credentials.username.c_str(),
+                            credentials.password.c_str(),
+                            credentials.database.c_str(),
+                            credentials.port,
+                            nullptr,
+                            0)) {
+        cout << "Connection Error\n" << mysql_error(connection) << endl;
+    } else {
+        cout << "Connection Established successfully\n";
+    }
+
+}
+
+void DatabaseHandler::setCredentials(DbCredentials &cr) {
+    credentials.hostname = cr.hostname;
+
+    credentials.username = cr.username;
+
+    credentials.password = cr.password;
+
+    credentials.database = cr.database;
+
+    credentials.port = cr.port;
+}
+
+void DatabaseHandler::closeConnection() {
+    mysql_close(connection);
+}
+
+
+
+
+
+
+

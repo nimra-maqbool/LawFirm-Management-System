@@ -14,6 +14,7 @@ public:
     string password;
     string database;
     int port;
+    friend MYSQL;
 
     DbCredentials() {
         hostname = " ";
@@ -21,6 +22,22 @@ public:
         password = " ";
         database = " ";
         port = 0;
+    }
+
+    DbCredentials(const DbCredentials &db) {
+        hostname = db.hostname;
+        username = db.username;
+        password = db.password;
+        database = db.database;
+        port = db.port;
+    }
+
+    void display() const {
+        cout << "hostname: " << hostname << endl;
+        cout << "username: " << username << endl;
+        cout << "password: " << password << endl;
+        cout << "database: " << database << endl;
+        cout << "port: " << port << endl;
     }
 };
 

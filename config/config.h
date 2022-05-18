@@ -22,7 +22,7 @@ public:
        databaseCredentialsFileLocation = "../database/credentials.txt";
     }
     void setupForFirstTime();
-    DbCredentials loadDatabaseCredentials();
+    void loadDatabaseCredentials(DbCredentials &credentials);
     bool configured();
 
 
