@@ -6,7 +6,6 @@
 #include "../include-headers/include-std.h"
 #include "mysql/mysql.h"
 
-#include "../database/databaseAttributes.h"
 #include "../database/DatabaseHandler.h"
 
 bool Config::configured() {
@@ -52,9 +51,9 @@ void Config::setupForFirstTime() {
             if (!databaseCredentialsFile.is_open()){
                 cout << "File error" << endl;
             }
-            databaseCredentialsFile << credentials.hostname << "," << credentials.username << ","
+            databaseCredentialsFile << credentials.hostname << "\n" << credentials.username << "\n"
                                     << credentials.password
-                                    << "," << credentials.database << "," << credentials.port;
+                                    << "\n" << credentials.database << "\n" << credentials.port;
             databaseCredentialsFile.close();
         }
     }
@@ -79,8 +78,28 @@ void Config::setupForFirstTime() {
         cout << "error\n " << mysql_error(connection) << endl;
     }
     checkConfigFile.open(checkConfigFileLocation,ios::out);
+    checkConfigFile << " ";
     checkConfigFile.close();
 
     mysql_close(connection);
 
 }
+
+void Config::loadDatabaseCredentials(DbCredentials &credentials) {
+    databaseCredentialsFile.open(databaseCredentialsFileLocation, ios::in);
+    if (databaseCredentialsFile.is_open()){
+        databaseCredentialsFile >> credentials.hostname;
+        databaseCredentialsFile >> credentials.username;
+        databaseCredentialsFile >> credentials.password;
+        databaseCredentialsFile >> credentials.database;
+        databaseCredentialsFile >> credentials.port;
+        databaseCredentialsFile.close();
+    } else {
+        cout << "error. file does not exist\n";
+    }
+
+
+}
+
+
+
