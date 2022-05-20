@@ -3,3 +3,4 @@ build-cygwin-debug/law_firm_case_management_system.exe
 *.json
 *.json
 *.o
+*.stackdump
