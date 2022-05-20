@@ -1,9 +1,0 @@
-# ninja log v5
-4891	5493	1653062852066671200	law_firm_case_management_system.exe	3f3b54101ce20c0b
-90	8736	1653062834292166200	CMakeFiles/law_firm_case_management_system.dir/config/config.cpp.o	fb7baeb7febae7c4
-46	4890	1653062851466176300	CMakeFiles/law_firm_case_management_system.dir/database/DatabaseHandler.cpp.o	983c0cb05cb46bfe
-58	2775	1652770241072489100	CMakeFiles/law_firm_case_management_system.dir/database/databaseAttributes.cpp.o	895547ce4d06761c
-575	1053	1652974888681894800	CMakeFiles/law_firm_case_management_system.dir/user-roles/admin/adminFunctions.cpp.o	2a52d4979c1cbbb
-25	8969	1653062834528046700	CMakeFiles/law_firm_case_management_system.dir/main.cpp.o	3d4beeee6b19223c
-211	9717	1653062835299603900	CMakeFiles/law_firm_case_management_system.dir/login-system/loginSystem.cpp.o	67402bb9744a422b
-295	11605	1653062837202723000	CMakeFiles/law_firm_case_management_system.dir/login-system/loginFunctions.cpp.o	56304fa540805308
