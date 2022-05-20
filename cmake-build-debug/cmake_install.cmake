@@ -1,4 +1,4 @@
-# Install script for directory: /cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system
+# Install script for directory: /cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -45,5 +45,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6"/>
+	<Project>
+		<Option title="law_firm_case_management_system"/>
+		<Option makefile_is_custom="1"/>
+		<Option compiler="gcc"/>
+		<Option virtualFolders="CMake Files\;"/>
+		<Build>
+			<Target title="all">
+				<Option working_dir="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 all"/>
+					<CompileFile command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="edit_cache">
+				<Option working_dir="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 edit_cache"/>
+					<CompileFile command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="rebuild_cache">
+				<Option working_dir="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 rebuild_cache"/>
+					<CompileFile command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="law_firm_case_management_system">
+				<Option output="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/law_firm_case_management_system.exe" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include/c++"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include/c++/x86_64-pc-cygwin"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include/c++/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include"/>
+					<Add directory="/usr/include"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/../../../../lib/../include/w32api"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 law_firm_case_management_system"/>
+					<CompileFile command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="law_firm_case_management_system/fast">
+				<Option output="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/law_firm_case_management_system.exe" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include/c++"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include/c++/x86_64-pc-cygwin"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include/c++/backward"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/include"/>
+					<Add directory="/usr/include"/>
+					<Add directory="/usr/lib/gcc/x86_64-pc-cygwin/11/../../../../lib/../include/w32api"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 law_firm_case_management_system/fast"/>
+					<CompileFile command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make.exe -j8 -f &quot;/cygdrive/f/ITU\ ALL\ DATA/SEMESTER\ 2/OBJECT\ ORIENTED\ PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+		</Build>
+		<Unit filename="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/config/config.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/config/config.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/database/DatabaseHandler.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/database/DatabaseHandler.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/database/DbCredentials.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/database/databaseAttributes.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/database/databaseAttributes.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/include-headers/include-std.h">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/main.cpp">
+			<Option target="law_firm_case_management_system"/>
+		</Unit>
+		<Unit filename="/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/CMakeLists.txt">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+	</Project>
+</CodeBlocks_project_file>

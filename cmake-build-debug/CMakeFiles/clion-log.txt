@@ -1,4 +1,4 @@
-"C:\Users\Waleed Hussain\AppData\Local\JetBrains\CLion2022.1\cygwin_cmake\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=/cygdrive/c/Program Files/JetBrains/CLion 2021.2.2/bin/ninja/cygwin/ninja.exe" -G Ninja -S "/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system" -B "/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug"
+C:\Users\Lenovo\AppData\Local\JetBrains\CLion2021.2\cygwin_cmake\bin\cmake.exe -DCMAKE_BUILD_TYPE=Debug -DCMAKE_DEPENDS_USE_COMPILER=FALSE -G "CodeBlocks - Unix Makefiles" "/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c"
 -- The C compiler identification is GNU 11.3.0
 -- The CXX compiler identification is GNU 11.3.0
 -- Detecting C compiler ABI info
@@ -13,4 +13,4 @@
 -- Detecting CXX compile features - done
 -- Configuring done
 -- Generating done
--- Build files have been written to: /cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug
+-- Build files have been written to: /cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug
