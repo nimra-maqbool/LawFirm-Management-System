@@ -1,3 +1,0 @@
-/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/CMakeFiles/edit_cache.dir
-/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/CMakeFiles/rebuild_cache.dir
-/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/CMakeFiles/law_firm_case_management_system.dir
