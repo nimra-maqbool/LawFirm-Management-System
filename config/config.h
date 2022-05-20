@@ -27,4 +27,15 @@ public:
 
 
 };
+
+struct lawFirmInfo{
+    string firmName = " ";
+    string address = " ";
+    string contactEmail = " ";
+    string generalEmail = " ";
+    long int fax= 0;
+    long int contactNumber = 0;
+    int countryCallingCode = 0;
+
+};
 #endif //LAW_FIRM_CASE_MANAGEMENT_SYSTEM_CONFIG_H

@@ -10,6 +10,10 @@ add_executable(law_firm_case_management_system
         include-headers/include-std.h
         database/DatabaseHandler.cpp
         database/DatabaseHandler.h
-        database/DbCredentials.h)
+        database/DbCredentials.h
+        login-system/loginSystem.cpp
+        login-system/loginSystem.h
+        )
 
+# mysql and mariadb library included for database
 target_link_libraries(law_firm_case_management_system mysqlclient)
