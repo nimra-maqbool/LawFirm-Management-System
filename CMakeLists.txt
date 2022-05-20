@@ -13,6 +13,10 @@ add_executable(law_firm_case_management_system
         database/DbCredentials.h
         login-system/loginSystem.cpp
         login-system/loginSystem.h
+        case-file-management-system/CaseFile.h
+        case-file-management-system/CaseFile.cpp
+        user-management/user-functions/Manager/manger.cpp
+        user-management/user-functions/Manager/manger.h
         )
 
 # mysql and mariadb library included for database
