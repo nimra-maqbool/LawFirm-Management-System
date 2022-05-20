@@ -1,4 +1,0 @@
-"C:\Users\Waleed Hussain\AppData\Local\JetBrains\CLion2022.1\cygwin_cmake\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=/cygdrive/c/Program Files/JetBrains/CLion 2021.2.2/bin/ninja/cygwin/ninja.exe" -G Ninja -S "/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system" -B "/cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug"
--- Configuring done
--- Generating done
--- Build files have been written to: /cygdrive/c/Users/Waleed Hussain/Work/Waleed/University/ITU/OOP/Project/Code/law-firm-case-management-system/cmake-build-debug
