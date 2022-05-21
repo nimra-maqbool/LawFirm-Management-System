@@ -17,7 +17,8 @@ add_executable(law_firm_case_management_system
         case-file-management-system/CaseFile.cpp
         user-management/user-functions/Manager/manger.cpp
         user-management/user-functions/Manager/manger.h
-        )
+        user-management/user-functions/Admin/AdminFunctions.cpp
+        user-management/user-functions/Admin/AdminFunctions.h)
 
 # mysql and mariadb library included for database
 target_link_libraries(law_firm_case_management_system mysqlclient)
