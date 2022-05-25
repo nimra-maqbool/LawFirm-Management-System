@@ -1,0 +1,129 @@
+Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" did not produce an executable in "/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/CMakeFiles/3.20.2/CompilerIdCXX".
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/cygstart.exe 
+Build flags: 
+Id flags: -c 
+
+The output was:
+2
+/usr/bin/cygstart: bad argument -c: unknown option
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/cygstart.exe 
+Build flags: 
+Id flags: --c++ 
+
+The output was:
+2
+/usr/bin/cygstart: bad argument --c++: unknown option
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/cygstart.exe 
+Build flags: 
+Id flags: --ec++ 
+
+The output was:
+2
+/usr/bin/cygstart: bad argument --ec++: unknown option
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/cygstart.exe 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+2
+/usr/bin/cygstart: bad argument --target=arm-arm-none-eabi: unknown option
+
+
+Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" did not produce an executable in "/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/CMakeFiles/3.20.2/CompilerIdCXX".
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/cygstart.exe 
+Build flags: 
+Id flags: -c 
+
+The output was:
+2
+/usr/bin/cygstart: bad argument -c: unknown option
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/cygstart.exe 
+Build flags: 
+Id flags: --c++ 
+
+The output was:
+2
+/usr/bin/cygstart: bad argument --c++: unknown option
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/cygstart.exe 
+Build flags: 
+Id flags: --ec++ 
+
+The output was:
+2
+/usr/bin/cygstart: bad argument --ec++: unknown option
+
+
+Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" failed.
+Compiler: /usr/bin/cygstart.exe 
+Build flags: 
+Id flags: --target=arm-arm-none-eabi;-mcpu=cortex-m3 
+
+The output was:
+2
+/usr/bin/cygstart: bad argument --target=arm-arm-none-eabi: unknown option
+
+
+Checking whether the CXX compiler is IAR using "" did not match "IAR .+ Compiler":
+Usage: cygstart [-oxefpwv?] [-a|--action=STRING] [-o|--open] [-x|--explore]
+        [-e|--edit] [-f|--find] [-p|--print] [-d|--directory=STRING]
+        [--hide] [--maximize] [--minimize] [--restore] [--show]
+        [--showmaximized] [--showminimized] [--showminnoactive] [--showna]
+        [--shownoactivate] [--shownormal] [-w|--wait] [-v|--verbose]
+        [-?|--help] [--usage] [--version] [--license] [--reference]
+        [OPTION]... FILE [ARGUMENTS]
+Checking whether the CXX compiler is IAR using "" did not match "IAR .+ Compiler":
+Usage: cygstart [-oxefpwv?] [-a|--action=STRING] [-o|--open] [-x|--explore]
+        [-e|--edit] [-f|--find] [-p|--print] [-d|--directory=STRING]
+        [--hide] [--maximize] [--minimize] [--restore] [--show]
+        [--showmaximized] [--showminimized] [--showminnoactive] [--showna]
+        [--shownoactivate] [--shownormal] [-w|--wait] [-v|--verbose]
+        [-?|--help] [--usage] [--version] [--license] [--reference]
+        [OPTION]... FILE [ARGUMENTS]
+Detecting CXX compiler ABI info failed to compile with the following output:
+Change Dir: /cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make.exe -f Makefile cmTC_00c66/fast && /usr/bin/make  -f CMakeFiles/cmTC_00c66.dir/build.make CMakeFiles/cmTC_00c66.dir/build
+make[1]: Entering directory '/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_00c66.dir/CMakeCXXCompilerABI.cpp.o
+/usr/bin/cygstart.exe    -o CMakeFiles/cmTC_00c66.dir/CMakeCXXCompilerABI.cpp.o -c /cygdrive/c/Users/Lenovo/AppData/Local/JetBrains/CLion2021.2/cygwin_cmake/share/cmake-3.20.2/Modules/CMakeCXXCompilerABI.cpp
+Unable to start 'CMakeFiles\cmTC_00c66.dir\CMakeCXXCompilerABI.cpp.o': The specified file was not found.
+make[1]: *** [CMakeFiles/cmTC_00c66.dir/build.make:78: CMakeFiles/cmTC_00c66.dir/CMakeCXXCompilerABI.cpp.o] Error 1
+make[1]: Leaving directory '/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/CMakeFiles/CMakeTmp'
+make: *** [Makefile:127: cmTC_00c66/fast] Error 2
+
+
+
+
+Determining if the CXX compiler works failed with the following output:
+Change Dir: /cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make.exe -f Makefile cmTC_9d319/fast && /usr/bin/make  -f CMakeFiles/cmTC_9d319.dir/build.make CMakeFiles/cmTC_9d319.dir/build
+make[1]: Entering directory '/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_9d319.dir/testCXXCompiler.cxx.o
+/usr/bin/cygstart.exe    -o CMakeFiles/cmTC_9d319.dir/testCXXCompiler.cxx.o -c "/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/CMakeFiles/CMakeTmp/testCXXCompiler.cxx"
+Unable to start 'CMakeFiles\cmTC_9d319.dir\testCXXCompiler.cxx.o': The specified file was not found.
+make[1]: *** [CMakeFiles/cmTC_9d319.dir/build.make:78: CMakeFiles/cmTC_9d319.dir/testCXXCompiler.cxx.o] Error 1
+make[1]: Leaving directory '/cygdrive/f/ITU ALL DATA/SEMESTER 2/OBJECT ORIENTED PROGRAMMING/ASSIGNMENTS/2022-spring-ce-oop-week9-semester-project-team-c/cmake-build-debug/CMakeFiles/CMakeTmp'
+make: *** [Makefile:127: cmTC_9d319/fast] Error 2
+
+
+
